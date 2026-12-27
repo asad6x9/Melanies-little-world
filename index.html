@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mel's Little World</title>
+    <link rel="icon" href="images/Mel1.jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loadingScreen">
+    <div class="loadingPaws">
+        <span>🐾</span>
+        <span>🐾</span>
+        <span>🐾</span>
+    </div>
+
+    <h2>Mel's Little World</h2>
+    <p>Preparing a little happiness...</p>
+
+    <div class="loadingBar">
+        <div class="loadingProgress"></div>
+    </div>
+</div>
+<button id="themeToggle" onclick="toggleTheme()">
+    🌙 Night Mode
+</button>
+    <h1>Welcome to Melanie's Little World 🐾</h1>
+    <p>Small paws. Big personality. Endless cuteness.</p>
+    <img src="images/Mel1.jpeg" alt="Mel the cat" width="300">
+    <h2>The Mel Diaries ♡</h2>
+
+<div class="gallery">
+    <img src="images/Mel2.jpeg" alt="Mel">
+    <img src="images/Mel3.jpeg" alt="Mel">
+    <img src="images/Mel4.jpeg" alt="Mel">
+    </div>
+    <section class="about">
+    <h2>Meet Mel 🐾</h2>
+    <p>Age: Almost 7 years old</p>
+    <p>Occupation: Professional Napper</p>
+    <p>Special Talent: Being Adorable</p>
+    <p>Cuteness Level: 100/110</p>
+   <button onclick="petMel()">Give Mel a Pet ♡</button>
+<p id="counter">Mel has received 0 pets!</p>
+<button onclick="surprise()">A Little Surprise 🎁</button>
+<p id="message"></p>
+</section>
+ <section class="letter">
+    <h2>A Little Note for Mel's Human 🐾</h2>
+    <p>A little surprise, just for you.</p>
+
+    <button onclick="openLetter()">
+        Open Your Letter 💌
+    </button>
+
+    <div id="secretLetter">
+        <p>
+            I know things haven't been easy for you lately,
+            but remember that difficult times don't last forever.
+            I hope better days are just around the corner.
+            Until then, here's a little something to make you smile.
+        </p>
+
+        <p>Hope you like this little surprise!</p>
+        <p>— Asad</p>
+    </div>
+</section>
+<section class="game">
+    <h2>Where is Mel? 🐾</h2>
+    <p>Mel is hiding inside one of these boxes!</p>
+
+    <div class="boxes">
+        <button onclick="findMel(0)">📦</button>
+        <button onclick="findMel(1)">📦</button>
+        <button onclick="findMel(2)">📦</button>
+    </div>
+
+    <p id="gameMessage">Choose a box!</p>
+    <p id="treatScore">Treats earned: 0 🐟</p>
+
+    <button onclick="resetGame()">Play Again</button>
+</section>
+<section class="artStudio">
+
+    <h2>Mel's Art Studio 🎨</h2>
+
+    <p>A little space for your imagination.</p>
+
+    <canvas id="drawingCanvas"></canvas>
+
+    <div class="artTools">
+        <div class="stampTools">
+    <button onclick="setStamp('🐾')">🐾</button>
+    <button onclick="setStamp('❤️')">❤️</button>
+    <button onclick="setStamp('⭐')">⭐</button>
+    <button onclick="setStamp('🌸')">🌸</button>
+    <button onclick="setStamp('🐱')">🐱</button>
+    <button onclick="setStamp('')">🖌️</button>
+</div>
+
+        <input type="color" id="brushColor">
+        <div class="colorPalette">
+    <button style="background:#000000" onclick="setColor('#000000')"></button>
+    <button style="background:#ff69b4" onclick="setColor('#ff69b4')"></button>
+    <button style="background:#ff0000" onclick="setColor('#ff0000')"></button>
+    <button style="background:#ffa500" onclick="setColor('#ffa500')"></button>
+    <button style="background:#ffd700" onclick="setColor('#ffd700')"></button>
+    <button style="background:#32cd32" onclick="setColor('#32cd32')"></button>
+    <button style="background:#87ceeb" onclick="setColor('#87ceeb')"></button>
+    <button style="background:#9370db" onclick="setColor('#9370db')"></button>
+</div>
+        <laMel for="brushSize">Brush Size:</laMel>
+
+<input type="range" id="brushSize"
+       min="1" max="30" value="4">
+
+        <button onclick="undoArt()">Undo ↶</button>
+       
+        <button onclick="redoArt()">Redo ↪</button>
+
+        <button onclick="eraseArt()">Eraser</button>
+
+        <button onclick="clearArt()">Clear</button>
+
+        <button onclick="saveArt()">Save Art</button>
+
+    </div>
+
+    <p>Every masterpiece begins with a little imagination. 🐾</p>
+
+</section>
+
+<footer>
+    <p>Made with care for Mel and her talented human ♡ (Arina).</p>
+    <p>Designed by Asad | 2026</p>
+</footer>
+<script src="SCRIPT.JS"></script>
+</body>
+</html>
